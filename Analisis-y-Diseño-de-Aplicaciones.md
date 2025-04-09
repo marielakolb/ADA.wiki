@@ -1,4 +1,4 @@
-¿Qué es un Diagrama de Flujo de Datos (DFD)?
+# ¿Qué es un Diagrama de Flujo de Datos (DFD)?
 
 Un DFD es una representación gráfica del flujo de datos a través de un sistema de información. Muestra cómo los datos se mueven, se transforman y se almacenan dentro del sistema. Es una herramienta muy útil para comprender y comunicar la lógica de un sistema.
 
@@ -35,16 +35,7 @@ En este ejemplo muy simple, podríamos considerar un almacén de datos para guar
 
 Este diagrama muestra el sistema como una única burbuja y sus interacciones con las entidades externas.
 
-+-------------+      Pedido      +-----------+      Pedido Entregado    +----------+
-|   Cliente   |----------------->| Sistema de|------------------------->| Cliente  |
-+-------------+                  |  Pedidos  |                          +----------+
-                                 +-----------+
-                                       ^
-                                       | Detalles del Pedido
-                                       |
-+-----------+      Pedido Preparado    |
-| Cocinero  |<-------------------------+
-+-----------+
+
 
 6. Dibujar el Diagrama de Nivel 1 (Descomposición del Sistema):
 
