@@ -4,10 +4,10 @@ Un DFD es una representación gráfica del flujo de datos a través de un sistem
 
 ## Elementos principales de un DFD:
 
-Entidad Externa (Cuadrado o Rectángulo): Representa una fuente o destino de datos que está fuera del sistema que se está modelando (por ejemplo, un cliente, un proveedor, otro sistema).
-Proceso (Círculo o Rectángulo con esquinas redondeadas): Representa una actividad o función que transforma los datos.
-Flujo de Datos (Flecha): Indica la dirección en la que los datos se mueven entre los elementos del diagrama. La etiqueta de la flecha describe los datos que fluyen.
-Almacén de Datos (Dos líneas paralelas abiertas por un lado): Representa un lugar donde se almacenan los datos (por ejemplo, una base de datos, un archivo).
+* **Entidad Externa (Cuadrado o Rectángulo)**: Representa una fuente o destino de datos que está fuera del sistema que se está modelando (por ejemplo, un cliente, un proveedor, otro sistema).
+* **Proceso (Círculo o Rectángulo con esquinas redondeadas)**: Representa una actividad o función que transforma los datos.
+* Flujo de Datos (Flecha): Indica la dirección en la que los datos se mueven entre los elementos del diagrama. La etiqueta de la flecha describe los datos que fluyen.
+* **Almacén de Datos (Dos líneas paralelas abiertas por un lado)**: Representa un lugar donde se almacenan los datos (por ejemplo, una base de datos, un archivo).
 **Ejemplo Sencillo: _Sistema de Pedidos de una Cafetería_**
 
 Vamos a modelar un sistema muy básico para tomar pedidos en una cafetería.
