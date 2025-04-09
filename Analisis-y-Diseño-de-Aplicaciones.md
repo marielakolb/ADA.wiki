@@ -2,42 +2,42 @@
 
 Un DFD es una representación gráfica del flujo de datos a través de un sistema de información. Muestra cómo los datos se mueven, se transforman y se almacenan dentro del sistema. Es una herramienta muy útil para comprender y comunicar la lógica de un sistema.
 
-Elementos principales de un DFD:
+## Elementos principales de un DFD:
 
 Entidad Externa (Cuadrado o Rectángulo): Representa una fuente o destino de datos que está fuera del sistema que se está modelando (por ejemplo, un cliente, un proveedor, otro sistema).
 Proceso (Círculo o Rectángulo con esquinas redondeadas): Representa una actividad o función que transforma los datos.
 Flujo de Datos (Flecha): Indica la dirección en la que los datos se mueven entre los elementos del diagrama. La etiqueta de la flecha describe los datos que fluyen.
 Almacén de Datos (Dos líneas paralelas abiertas por un lado): Representa un lugar donde se almacenan los datos (por ejemplo, una base de datos, un archivo).
-Ejemplo Sencillo: Sistema de Pedidos de una Cafetería
+**Ejemplo Sencillo: _Sistema de Pedidos de una Cafetería_**
 
 Vamos a modelar un sistema muy básico para tomar pedidos en una cafetería.
 
-1. Identificar las Entidades Externas:
+## 1. Identificar las Entidades Externas:
 
 Cliente: Quien realiza el pedido.
 Cocinero: Quien prepara el pedido.
-2. Identificar los Procesos Principales:
+## 2. Identificar los Procesos Principales:
 
 Recibir Pedido: El proceso donde se toma la orden del cliente.
 Preparar Pedido: El proceso donde se elabora la bebida o comida.
 Entregar Pedido: El proceso donde se entrega el pedido al cliente.
-3. Identificar los Flujos de Datos:
+## 3. Identificar los Flujos de Datos:
 
 Pedido: La información que el cliente proporciona (qué desea ordenar).
 Detalles del Pedido: La información del pedido que se envía al cocinero.
 Pedido Preparado: El producto terminado que el cocinero entrega.
 Pedido Entregado: La confirmación de que el pedido ha sido entregado al cliente.
-4. Identificar los Almacenes de Datos (si los hay en este ejemplo simple):
+## 4. Identificar los Almacenes de Datos (si los hay en este ejemplo simple):
 
 En este ejemplo muy simple, podríamos considerar un almacén de datos para guardar el menú, pero para mantenerlo sencillo, omitiremos un almacén explícito por ahora. En un sistema más complejo, tendríamos una base de datos de productos, precios, etc.
 
-5. Dibujar el Diagrama de Nivel 0 (Diagrama de Contexto):
+## 5. Dibujar el Diagrama de Nivel 0 (Diagrama de Contexto):
 
 Este diagrama muestra el sistema como una única burbuja y sus interacciones con las entidades externas.
 
+descargas/diag1.png
 
-
-6. Dibujar el Diagrama de Nivel 1 (Descomposición del Sistema):
+## 6. Dibujar el Diagrama de Nivel 1 (Descomposición del Sistema):
 
 Este diagrama descompone el proceso principal del sistema en subprocesos.
 
