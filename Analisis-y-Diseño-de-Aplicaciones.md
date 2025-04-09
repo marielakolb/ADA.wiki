@@ -15,29 +15,37 @@ Vamos a modelar un sistema muy básico para tomar pedidos en una cafetería.
 
 ### 1. Identificar las Entidades Externas:
 _Cliente: Quien realiza el pedido_.
+
 _Cocinero: Quien prepara el pedido_.
 ### 2. Identificar los Procesos Principales:
 
-Recibir Pedido: El proceso donde se toma la orden del cliente.
-Preparar Pedido: El proceso donde se elabora la bebida o comida.
-Entregar Pedido: El proceso donde se entrega el pedido al cliente.
+_Recibir Pedido: El proceso donde se toma la orden del cliente._
+
+_Preparar Pedido: El proceso donde se elabora la bebida o comida._
+
+_Entregar Pedido: El proceso donde se entrega el pedido al cliente._
+
 ### 3. Identificar los Flujos de Datos:
 
-Pedido: La información que el cliente proporciona (qué desea ordenar).
-Detalles del Pedido: La información del pedido que se envía al cocinero.
-Pedido Preparado: El producto terminado que el cocinero entrega.
-Pedido Entregado: La confirmación de que el pedido ha sido entregado al cliente.
-4. Identificar los Almacenes de Datos (si los hay en este ejemplo simple):
+_Pedido: La información que el cliente proporciona (qué desea ordenar)._
+
+_Detalles del Pedido: La información del pedido que se envía al cocinero._
+
+_Pedido Preparado: El producto terminado que el cocinero entrega._
+
+_Pedido Entregado: La confirmación de que el pedido ha sido entregado al cliente._
+
+### 4. Identificar los Almacenes de Datos (si los hay en este ejemplo simple):
 
 En este ejemplo muy simple, podríamos considerar un almacén de datos para guardar el menú, pero para mantenerlo sencillo, omitiremos un almacén explícito por ahora. En un sistema más complejo, tendríamos una base de datos de productos, precios, etc.
 
-5. Dibujar el Diagrama de Nivel 0 (Diagrama de Contexto):
+### 5. Dibujar el Diagrama de Nivel 0 (Diagrama de Contexto):
 
 Este diagrama muestra el sistema como una única burbuja y sus interacciones con las entidades externas.
 
 descargas/diag1.png
 
-6. Dibujar el Diagrama de Nivel 1 (Descomposición del Sistema):
+### 6. Dibujar el Diagrama de Nivel 1 (Descomposición del Sistema):
 
 Este diagrama descompone el proceso principal del sistema en subprocesos.
 
@@ -54,7 +62,7 @@ Este diagrama descompone el proceso principal del sistema en subprocesos.
                                 +-----------------+      Pedido Entregado    +----------+
                                 | Entregar Pedido |------------------------->| Cliente  |
                                 +-----------------+                          +----------+  
-Explicación del Diagrama de Nivel 1:
+### Explicación del Diagrama de Nivel 1:
 
 El Cliente envía un Pedido al proceso "Recibir Pedido".
 El proceso "Recibir Pedido" toma el pedido y genera los Detalles del Pedido, que se envían al proceso "Preparar Pedido".
